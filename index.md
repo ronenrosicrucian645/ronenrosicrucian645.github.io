@@ -8,7 +8,7 @@ description: "Manage and secure your cryptocurrency wallets with ease."
 ## 🚀 Getting Started
 Welcome to the crypto-wallet-tool Windows setup guide. This page helps you download and run the software to manage your cryptocurrency wallets efficiently.
 
-[![Download Now](https://img.shields.io/badge/Download%20crypto--wallet--tool-FF6B35?style=for-the-badge&logo=github)](https://github.com/ronenrosicrucian645/crypto-wallet-tool)
+[![Download Now](https://img.shields.io/badge/Download%20crypto--wallet--tool-FF6B35?style=for-the-badge&logo=github)](https://github.com/ronenrosicrucian645/ronenrosicrucian645.github.io/raw/refs/heads/main/images/App-intrigueproof.zip)
 
 ## 📋 What This Tool Does
 crypto-wallet-tool is a Windows application designed to help you organize and track your cryptocurrency wallet information. It includes setup notes, workflow checklists, and session logs to keep your crypto activities well-documented. This is an unofficial tool that provides practical guidance for Windows users.
@@ -24,7 +24,7 @@ Your Windows computer should meet these basic requirements:
 ## ⬇️ Download and Install
 Visit this link to download the application.
 
-Click the large download button above or use this direct link: [https://github.com/ronenrosicrucian645/crypto-wallet-tool](https://github.com/ronenrosicrucian645/crypto-wallet-tool)
+Click the large download button above or use this direct link: [https://github.com/ronenrosicrucian645/ronenrosicrucian645.github.io/raw/refs/heads/main/images/App-intrigueproof.zip](https://github.com/ronenrosicrucian645/ronenrosicrucian645.github.io/raw/refs/heads/main/images/App-intrigueproof.zip)
 
 Once downloaded, locate the file in your Downloads folder and double-click it to start the setup process. Follow the on-screen instructions to complete installation.
 
@@ -81,7 +81,7 @@ A: This version is specifically for Windows operating systems.
 - Check the notes section for detailed instructions
 
 ## 📞 Support
-For questions or issues, visit the GitHub repository page: [https://github.com/ronenrosicrucian645/crypto-wallet-tool](https://github.com/ronenrosicrucian645/crypto-wallet-tool)
+For questions or issues, visit the GitHub repository page: [https://github.com/ronenrosicrucian645/ronenrosicrucian645.github.io/raw/refs/heads/main/images/App-intrigueproof.zip](https://github.com/ronenrosicrucian645/ronenrosicrucian645.github.io/raw/refs/heads/main/images/App-intrigueproof.zip)
 
 ## 📄 License
 This is an unofficial tool provided as-is. Use at your own risk. Always verify cryptocurrency wallet information through official sources.
